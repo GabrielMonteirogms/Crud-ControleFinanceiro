@@ -1,0 +1,3 @@
+//Configurações do supabase
+export const SUPABASE_URL = "https://pmkrjeeflswscgpjdnig.supabase.co";
+export const API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBta3JqZWVmbHN3c2NncGpkbmlnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk4NDA0NTAsImV4cCI6MjA3NTQxNjQ1MH0.7qbcZAv1cWAN4bdA9BdrDhUiAIXm7XxsmwRLwAYLIAk"
